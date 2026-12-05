@@ -19,13 +19,13 @@ class DeleteProductsCommand {
   Future<void> execute(List<int> ids) async {
     if (ids.isEmpty) return;
 
-    // 1. Delete products from the server.
+    // 1. Delete products.
     await productRepository.deleteProducts(ids);
 
-    // 2. Remove them from the cart.
+    // 2. Remove products from cart.
     await cartRepository.removeProducts(ids);
 
-    // 3. Remove them from favorites.
+    // 3. Remove products from favorites.
     await favoriteRepository.removeProducts(ids);
   }
 }
