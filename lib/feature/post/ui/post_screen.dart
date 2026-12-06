@@ -1,5 +1,4 @@
 import 'package:fake_shop/feature/post/ui/providers/providers.dart';
-import 'package:fake_shop/feature/post/ui/providers/ui_provider.dart';
 import 'package:fake_shop/feature/post/ui/widget/fav_button.dart';
 import 'package:fake_shop/feature/post/ui/widget/post_card.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
