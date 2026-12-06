@@ -1,5 +1,5 @@
-import 'package:fake_shop/feature/post/data/entities/post_entity.dart';
+import '../entities/post_entity.dart';
 
-abstract  class  PostRepository{
+abstract class PostRepository {
   Future<List<PostEntity>> getAllPost();
 }

@@ -5,9 +5,9 @@ part 'post_entity.freezed.dart';
 @freezed
 abstract class PostEntity with _$PostEntity {
   const factory PostEntity({
-    required int user_id,
-    required int id,
-    required String title,
-    required String body,
+    required int? user_id,
+    required int? id,
+    required String? title,
+    required String? body,
   }) = _PostEntity;
 }

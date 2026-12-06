@@ -16,7 +16,7 @@ T _$identity<T>(T value) => value;
 /// @nodoc
 mixin _$PostModel {
 
- int get user_id; int get id; String get title; String get body;
+ int? get user_id; int? get id; String? get title; String? get body;
 /// Create a copy of PostModel
 /// with the given fields replaced by the non-null parameter values.
 @JsonKey(includeFromJson: false, includeToJson: false)
@@ -54,7 +54,7 @@ abstract mixin class $PostModelCopyWith<$Res>  {
   factory $PostModelCopyWith(PostModel value, $Res Function(PostModel) _then) = _$PostModelCopyWithImpl;
 @useResult
 $Res call({
- int user_id, int id, String title, String body
+ int? user_id, int? id, String? title, String? body
 });
 
 
@@ -71,13 +71,13 @@ class _$PostModelCopyWithImpl<$Res>
 
 /// Create a copy of PostModel
 /// with the given fields replaced by the non-null parameter values.
-@pragma('vm:prefer-inline') @override $Res call({Object? user_id = null,Object? id = null,Object? title = null,Object? body = null,}) {
+@pragma('vm:prefer-inline') @override $Res call({Object? user_id = freezed,Object? id = freezed,Object? title = freezed,Object? body = freezed,}) {
   return _then(PostModel(
-user_id: null == user_id ? _self.user_id : user_id // ignore: cast_nullable_to_non_nullable
-as int,id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
-as int,title: null == title ? _self.title : title // ignore: cast_nullable_to_non_nullable
-as String,body: null == body ? _self.body : body // ignore: cast_nullable_to_non_nullable
-as String,
+user_id: freezed == user_id ? _self.user_id : user_id // ignore: cast_nullable_to_non_nullable
+as int?,id: freezed == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
+as int?,title: freezed == title ? _self.title : title // ignore: cast_nullable_to_non_nullable
+as String?,body: freezed == body ? _self.body : body // ignore: cast_nullable_to_non_nullable
+as String?,
   ));
 }
 
@@ -162,7 +162,7 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( int user_id,  int id,  String title,  String body)?  $default,{required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( int? user_id,  int? id,  String? title,  String? body)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _PostModel() when $default != null:
 return $default(_that.user_id,_that.id,_that.title,_that.body);case _:
@@ -183,7 +183,7 @@ return $default(_that.user_id,_that.id,_that.title,_that.body);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( int user_id,  int id,  String title,  String body)  $default,) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( int? user_id,  int? id,  String? title,  String? body)  $default,) {final _that = this;
 switch (_that) {
 case _PostModel():
 return $default(_that.user_id,_that.id,_that.title,_that.body);case _:
@@ -203,7 +203,7 @@ return $default(_that.user_id,_that.id,_that.title,_that.body);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( int user_id,  int id,  String title,  String body)?  $default,) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( int? user_id,  int? id,  String? title,  String? body)?  $default,) {final _that = this;
 switch (_that) {
 case _PostModel() when $default != null:
 return $default(_that.user_id,_that.id,_that.title,_that.body);case _:
@@ -221,10 +221,10 @@ class _PostModel implements PostModel {
   const _PostModel({required this.user_id, required this.id, required this.title, required this.body});
   factory _PostModel.fromJson(Map<String, dynamic> json) => _$PostModelFromJson(json);
 
-@override final  int user_id;
-@override final  int id;
-@override final  String title;
-@override final  String body;
+@override final  int? user_id;
+@override final  int? id;
+@override final  String? title;
+@override final  String? body;
 
 /// Create a copy of PostModel
 /// with the given fields replaced by the non-null parameter values.
@@ -261,7 +261,7 @@ abstract mixin class _$PostModelCopyWith<$Res> implements $PostModelCopyWith<$Re
   factory _$PostModelCopyWith(_PostModel value, $Res Function(_PostModel) _then) = __$PostModelCopyWithImpl;
 @override @useResult
 $Res call({
- int user_id, int id, String title, String body
+ int? user_id, int? id, String? title, String? body
 });
 
 
@@ -278,13 +278,13 @@ class __$PostModelCopyWithImpl<$Res>
 
 /// Create a copy of PostModel
 /// with the given fields replaced by the non-null parameter values.
-@override @pragma('vm:prefer-inline') $Res call({Object? user_id = null,Object? id = null,Object? title = null,Object? body = null,}) {
+@override @pragma('vm:prefer-inline') $Res call({Object? user_id = freezed,Object? id = freezed,Object? title = freezed,Object? body = freezed,}) {
   return _then(_PostModel(
-user_id: null == user_id ? _self.user_id : user_id // ignore: cast_nullable_to_non_nullable
-as int,id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
-as int,title: null == title ? _self.title : title // ignore: cast_nullable_to_non_nullable
-as String,body: null == body ? _self.body : body // ignore: cast_nullable_to_non_nullable
-as String,
+user_id: freezed == user_id ? _self.user_id : user_id // ignore: cast_nullable_to_non_nullable
+as int?,id: freezed == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
+as int?,title: freezed == title ? _self.title : title // ignore: cast_nullable_to_non_nullable
+as String?,body: freezed == body ? _self.body : body // ignore: cast_nullable_to_non_nullable
+as String?,
   ));
 }
 

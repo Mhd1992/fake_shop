@@ -1,5 +1,5 @@
-import 'package:fake_shop/feature/post/data/entities/post_entity.dart';
 
+import '../entities/post_entity.dart';
 import '../repositories/post_repository.dart';
 
 class GetAllPostAction {
@@ -7,5 +7,5 @@ class GetAllPostAction {
 
   GetAllPostAction({required this.repository});
 
-  Future<List<PostEntity>> call() async => repository.getAllPost();
+  Future<List<PostEntity>> call()  => repository.getAllPost();
 }
